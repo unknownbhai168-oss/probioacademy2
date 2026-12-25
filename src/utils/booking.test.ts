@@ -100,8 +100,8 @@ test('buildDemoBookingWhatsAppUrl encodes message to official ProBio Academy Wha
   };
 
   const url = buildDemoBookingWhatsAppUrl(input);
-  assert.ok(url.startsWith('https://wa.me/918981800375?text='));
-  const decoded = decodeURIComponent(url.replace('https://wa.me/918981800375?text=', ''));
+  assert.ok(url.startsWith('https://wa.me/919051230472?text='));
+  const decoded = decodeURIComponent(url.replace('https://wa.me/919051230472?text=', ''));
   assert.ok(decoded.includes('Student Name: Riya Chatterjee'));
   assert.ok(decoded.includes('Parent Name: Ananya Chatterjee'));
   assert.ok(decoded.includes('Class/Course: Class 10'));
@@ -112,7 +112,7 @@ test('buildGeneralWhatsAppUrl encodes exact default enquiry prompt', () => {
   const url = buildGeneralWhatsAppUrl();
   assert.equal(
     url,
-    'https://wa.me/918981800375?text=Hello%20Sir!%20I%20would%20like%20to%20know%20more%20about%20ProBio%20Academy%20and%20its%20courses.'
+    'https://wa.me/919051230472?text=Hello%20Sir!%20I%20would%20like%20to%20know%20more%20about%20ProBio%20Academy%20and%20its%20courses.'
   );
 });
 
@@ -124,8 +124,8 @@ test('getLocalTodayIsoDate formats YYYY-MM-DD deterministically', () => {
 test('verified academy data integrity checks', () => {
   assert.equal(ACADEMY_INFO.name, 'PROBIO ACADEMY');
   assert.equal(ACADEMY_INFO.teacherName, 'Shubhajit Sir');
-  assert.equal(ACADEMY_INFO.phoneDisplay, '+91 89818 00375');
-  assert.equal(ACADEMY_INFO.whatsappNumber, '918981800375');
+  assert.equal(ACADEMY_INFO.phoneDisplay, '+91 90512 30472');
+  assert.equal(ACADEMY_INFO.whatsappNumber, '919051230472');
   assert.equal(COURSES.length, 6);
   assert.equal(QUALIFICATIONS.length, 3);
   assert.deepEqual(

@@ -106,7 +106,7 @@ export function formatDemoBookingMessage(data: AdmissionFormData): string {
 }
 
 /**
- * Builds the URL-encoded WhatsApp deep link targeting +91 89818 00375.
+ * Builds the URL-encoded WhatsApp deep link targeting +91 90512 30472.
  */
 export function buildDemoBookingWhatsAppUrl(data: AdmissionFormData): string {
   const message = formatDemoBookingMessage(data);

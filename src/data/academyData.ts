@@ -62,10 +62,10 @@ export const ACADEMY_INFO = {
   studentGroupPhotoUrl: '/assets/aistudio/image_48a471f3.png',
   studentCommunityPhotoUrl:
     '/assets/aistudio/WhatsApp_Image_2026-11-08_at_3.40.40_PM_dcc07762.jpeg',
-  phoneDisplay: '+91 89818 00375',
-  phoneHref: 'tel:+918981800375',
-  whatsappNumber: '918981800375',
-  whatsappBaseUrl: 'https://wa.me/918981800375',
+  phoneDisplay: '+91 90512 30472',
+  phoneHref: 'tel:+919051230472',
+  whatsappNumber: '919051230472',
+  whatsappBaseUrl: 'https://wa.me/919051230472',
   teachingRange: 'NEET UG (Class 11, Class 12 & Droppers) · Class 9–10 Foundation',
   neetFocusHeadline: 'Dedicated NEET UG Biology & Medical Entrance Coaching in Kolkata',
   addressLines: [
@@ -453,7 +453,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'contact-teacher',
     question: 'How can I connect directly with Shubhajit Sir?',
     answer:
-      'You can contact Shubhajit Sir directly by phone or WhatsApp at +91 89818 00375, or visit ProBio Academy in person at Bonhoogly, Baranagar, Kolkata.',
+      'You can contact Shubhajit Sir directly by phone or WhatsApp at +91 90512 30472, or visit ProBio Academy in person at Bonhoogly, Baranagar, Kolkata.',
   },
   {
     id: 'location',
